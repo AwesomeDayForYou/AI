@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วิวัฒนาการ AI: 2025–2026 | Timeline การเรียนรู้ AI เชิงลึก</title>
+    <meta name="description" content="สำรวจไทม์ไลน์เชิงโต้ตอบของพัฒนาการสำคัญของปัญญาประดิษฐ์ ตั้งแต่ต้นปี 2025 จนถึงปัจจุบัน เจาะลึก Agentic AI, LLM Specialization, และ AI Governance สำหรับนักเรียนมัธยมปลาย นักศึกษามหาวิทยาลัย และครูผู้สอน">
+    <link rel="canonical" href="[YOUR_CANONICAL_URL]">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* --- Base and Variables --- */
+        :root {
+            --primary-color: #007bff; /* Deep Blue for focus */
+            --secondary-color: #6c757d; /* Grey for supporting text */
+            --text-dark: #212529;
+            --text-light: #ffffff;
+            --bg-light: #f8f9fa; /* Light background */
+            --card-bg: #ffffff;
+            --timeline-line: #dee2e6;
+            --timeline-point: var(--primary-color);
+
+            /* Category Colors */
+            --color-product: #17a2b8; /* Cyan */
+            --color-research: #fd7e14; /* Orange */
+            --color-policy: #28a745; /* Green (Policy/Social) */
+            --color-partnership: #6f42c1; /* Purple */
+        }
+
+        /* --- High Contrast Mode --- */
+        body.high-contrast {
+            --text-dark: #ffffff;
+            --text-light: #000000;
+            --bg-light: #000000;
+            --card-bg: #1a1a1a;
+            --primary-color: #ffff00; /* Yellow */
+            --secondary-color: #ffffff;
+            --timeline-line: #ffffff;
+
+            --color-product: #00ffff;
+            --color-research: #ffaa00;
+            --color-policy: #00ff00;
+            --color-partnership: #ff00ff;
+
+            border: 3px solid var(--primary-color);
+        }
+        body.high-contrast .main-header, body.high-contrast .card-bg {
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        /* --- General & Typography --- */
+        body {
+            font-family: 'Kanit', 'Sukhumvit Set', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            margin: 0;
+            padding-top: 65px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .sr-only { /* Accessible hiding */
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+        /* Buttons */
+        .btn {
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s, opacity 0.3s, border-color 0.3s;
+            border: 1px solid transparent;
+        }
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border-color: var(--primary-color);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        .btn-link {
+            background: none;
+            color: var(--primary-color);
+            border: none;
+            padding: 0;
+            text-decoration: underline;
+            font-size: 1rem;
+        }
+        .btn-link:hover { text-decoration: none; opacity: 0.8; }
+
+        /* --- Header & Navigation --- */
+        .main-header {
+            background-color: var(--card-bg);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+        .main-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        nav button {
+            margin-left: 10px;
+        }
+
+        /* --- Hero Section --- */
+        .hero-section {
+            padding: 100px 0 80px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--bg-light), #e9ecef);
+        }
+        body.high-contrast .hero-section {
+            background: var(--bg-light);
+        }
+        .hero-title {
+            font-size: 2.8rem;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        .cta-group a {
+            margin: 0 10px;
+        }
+        .hero-image-placeholder {
+            margin-top: 40px;
+            font-size: 3rem;
+            color: var(--primary-color);
+        }
+        .hero-icon { margin: 0 10px; opacity: 0.8; }
+
+        /* --- Timeline Section --- */
+        .timeline-section {
+            padding: 60px 0;
+            overflow-x: hidden;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+        .timeline-controls {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .timeline-controls select {
+            padding: 10px 15px;
+            margin: 0 10px;
+            border: 1px solid var(--timeline-line);
+            border-radius: 5px;
+            background-color: var(--card-bg);
+            color: var(--text-dark);
+        }
+
+        .timeline-scroll-container {
+            position: relative;
+            padding: 40px 0;
+        }
+        .timeline-scroll-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            background-color: var(--timeline-line);
+            height: 100%;
+            z-index: 1;
+        }
+
+        .timeline-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            padding: 20px;
+            margin-bottom: 50px;
+            position: relative;
+            width: 45%; 
+            z-index: 2;
+            transition: all 0.3s ease-in-out;
+        }
+        .timeline-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Left/Right Alternation (Desktop) */
+        .timeline-card:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+        .timeline-card:nth-child(even) {
+            left: 55%;
+            text-align: left;
+        }
+
+        /* Timeline Point */
+        .timeline-card .timeline-point {
+            position: absolute;
+            top: 30px;
+            height: 18px;
+            width: 18px;
+            background-color: var(--timeline-point);
+            border-radius: 50%;
+            border: 4px solid var(--bg-light); /* Background color for halo effect */
+            z-index: 3;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+        .timeline-card:nth-child(odd) .timeline-point {
+            right: -31px; 
+        }
+        .timeline-card:nth-child(even) .timeline-point {
+            left: -33px; 
+        }
+
+        .event-title {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 1.25rem;
+        }
+        .event-summary {
+            font-size: 1rem;
+            color: var(--text-dark);
+        }
+        .event-citation {
+            display: block;
+            font-style: normal;
+            font-size: 0.85rem;
+            color: var(--secondary-color);
+            margin-top: 10px;
+            border-top: 1px dashed #e9ecef;
+            padding-top: 5px;
+        }
+        .timeline-card:nth-child(odd) .event-citation {
+            text-align: right;
+        }
+        .timeline-card:nth-child(even) .event-citation {
+            text-align: left;
+        }
+
+        /* Card Coloring based on Category (Border) */
+        .timeline-card[data-type="product"] { border: 5px solid var(--color-product); }
+        .timeline-card[data-type="research"] { border: 5px solid var(--color-research); }
+        .timeline-card[data-type="policy"] { border: 5px solid var(--color-policy); }
+        .timeline-card[data-type="partnership"] { border: 5px solid var(--color-partnership); }
+
+
+        /* --- Articles Section --- */
+        .articles-section {
+            padding: 60px 0;
+            background-color: #e9ecef;
+            text-align: center;
+        }
+        body.high-contrast .articles-section {
+            background-color: #0d0d0d;
+        }
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .article-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            text-align: left;
+            transition: transform 0.3s;
+        }
+        .article-card:hover {
+            transform: scale(1.02);
+        }
+        .article-title {
+            color: var(--text-dark);
+            font-size: 1.1rem;
+            min-height: 50px;
+        }
+        .btn-tertiary {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* --- CTA Section --- */
+        .cta-section {
+            padding: 80px 0;
+            text-align: center;
+        }
+        .btn-large {
+            font-size: 1.1rem;
+            padding: 15px 30px;
+            margin-top: 20px;
+        }
+
+        /* --- Footer --- */
+        .main-footer {
+            background-color: var(--text-dark);
+            color: #adb5bd;
+            padding: 30px 0;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        .main-footer a {
+            color: #adb5bd;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        .main-footer a:hover {
+            color: var(--primary-color);
+        }
+        .copyright {
+            margin-top: 15px;
+        }
+
+        /* --- Modal Styles --- */
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            display: none; 
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+        }
+        .modal[aria-hidden="false"] {
+            display: flex;
+        }
+        .modal-content {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 700px;
+            position: relative;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.4);
+            color: var(--text-dark);
+        }
+        .modal-content h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--timeline-line);
+            padding-bottom: 10px;
+        }
+        .source-link {
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid var(--timeline-line);
+            font-size: 0.9rem;
+        }
+        .btn-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--secondary-color);
+        }
+        .btn-close:hover {
+            color: var(--text-dark);
+        }
+
+
+        /* --- Responsive (Mobile First) --- */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.2rem; }
+            .hero-subtitle { font-size: 1rem; }
+            .cta-group { display: flex; flex-direction: column; gap: 10px; }
+            .cta-group a { margin: 0; }
+            
+            /* Mobile Timeline: Stacked */
+            .timeline-scroll-container::before {
+                left: 20px; 
+                transform: none;
+            }
+            .timeline-card {
+                width: calc(100% - 60px); 
+                left: 0 !important;
+                transform: translateX(0) !important;
+                margin-left: 50px; 
+                margin-bottom: 30px;
+                text-align: left !important;
+            }
+            .timeline-card:nth-child(odd) .timeline-point,
+            .timeline-card:nth-child(even) .timeline-point {
+                left: -33px; 
+                right: auto;
+            }
+            .main-header .container {
+                flex-direction: column;
+            }
+            nav button {
+                margin: 5px 5px 0;
+            }
+            .timeline-card .event-citation {
+                text-align: left !important; /* Force citation to the left */
+            }
+            .timeline-card .event-title {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body aria-live="polite">
+    <header class="main-header">
+        <div class="container">
+            <a href="/" class="logo">🤖 AI Evolution</a>
+            <nav aria-label="เมนูหลัก">
+                <button id="lang-toggle" class="btn btn-secondary" aria-label="อ่านเป็นภาษาอังกฤษ">
+                    <i class="fas fa-globe"></i> English
+                </button>
+                <button id="contrast-toggle" class="btn btn-secondary" aria-label="โหมดความคมชัดสูง">
+                    <i class="fas fa-adjust"></i> Contrast
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h1 class="hero-title">วิวัฒนาการ AI — จากต้นปี 2025 ถึง Q3/2026</h1>
+                <p class="hero-subtitle">สื่อการเรียนรู้แบบ Interactive: เจาะลึก Timeline, กรณีศึกษา, และชุดกิจกรรมสำหรับครูผู้สอน เพื่อทำความเข้าใจพัฒนาการสำคัญของปัญญาประดิษฐ์ในปัจจุบัน</p>
+                <div class="cta-group">
+                    <a href="#timeline-section" class="btn btn-primary" aria-label="เริ่มต้นด้วยการดูไทม์ไลน์"><i class="fas fa-chart-line"></i> ดูไทม์ไลน์</a>
+                    <a href="#articles" class="btn btn-secondary" aria-label="เข้าสู่บทความเชิงลึก"><i class="fas fa-book-open"></i> บทความเชิงลึก</a>
+                </div>
+                <div class="hero-image-placeholder" aria-hidden="true">
+                    <span class="hero-icon">🧠</span> <span class="hero-icon">💻</span> <span class="hero-icon">🏛️</span> <span class="hero-icon">⚙️</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline-section" class="timeline-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-history"></i> ไทม์ไลน์เชิงโต้ตอบ: เหตุการณ์สำคัญ 2025–2026</h2>
+                <div class="timeline-controls">
+                    <label for="filter-type" class="sr-only">กรองตามประเภท</label>
+                    <select id="filter-type" aria-label="ตัวกรองประเภทเหตุการณ์">
+                        <option value="all">ทั้งหมด</option>
+                        <option value="product">ผลิตภัณฑ์ (Product) 🎁</option>
+                        <option value="research">วิจัย (Research) 💡</option>
+                        <option value="policy">นโยบาย/สังคม (Policy/Social) 🏛️</option>
+                    </select>
+                </div>
+
+                <div class="timeline-scroll-container" role="feed" aria-label="เหตุการณ์สำคัญวิวัฒนาการ AI">
+                    <article class="timeline-card product" data-date="2025-02" data-type="product" role="article" aria-labelledby="event1-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event1-title" class="event-title">🎁 ก.พ. 2025: **OpenAI GPT-4.5** และ **o3-mini**</h3>
+                        <p class="event-summary">เปิดตัวโมเดลที่เน้น **EQ/Fluency** (GPT-4.5) และโมเดลที่เน้น **CoT/Reasoning** (o3-mini) เป็นการแยกกลุ่มผลิตภัณฑ์ที่ชัดเจน: ความลื่นไหล vs. การใช้เหตุผล</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-1')" aria-controls="modal-event-1"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                    <article class="timeline-card product" data-date="2025-05" data-type="product" role="article" aria-labelledby="event2-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event2-title" class="event-title">🎁 พ.ค. 2025: **Anthropic Claude 4 - Agentic Coding**</h3>
+                        <p class="event-summary">Anthropic ปล่อย Claude Opus 4 เน้นที่ความสามารถในการใช้โค้ด (Coding) และการทำงานแบบ **Agentic** ที่ยั่งยืนและแม่นยำ</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-2')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                    <article class="timeline-card research" data-date="2025-05" data-type="research" role="article" aria-labelledby="event3-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event3-title" class="event-title">💡 พ.ค. 2025: **Google I/O - Gemini Agent Mode & Project Mariner**</h3>
+                        <p class="event-summary">Google ประกาศนำ Agent Mode มาสู่แอป Gemini ให้ผู้ใช้มอบหมายงานที่ซับซ้อนหลายขั้นตอนได้ พร้อมเปิดตัว **Project Mariner** ต้นแบบ Agent จัดการงานบนเว็บ</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-3')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+                    
+                    <article class="timeline-card product" data-date="2025-08" data-type="product" role="article" aria-labelledby="event4-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event4-title" class="event-title">🎁 ส.ค. 2025: **Anthropic Claude Opus 4.1 - ยกระดับ Agentic Tasks**</h3>
+                        <p class="event-summary">อัปเกรด Opus 4 ที่เน้นการใช้โค้ดจริง (Real-World Coding) และการใช้เหตุผล (Reasoning) เป็นหลัก ถูกนำไปใช้ใน **GitHub Copilot**</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-4')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                    <article class="timeline-card product" data-date="2025-10" data-type="product" role="article" aria-labelledby="event5-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event5-title" class="event-title">🎁 ต.ค. 2025: **Claude Haiku 4.5 - Fast Executor**</h3>
+                        <p class="event-summary">โมเดลขนาดเล็กที่เร็วและถูกลง เน้น **Latency ต่ำ** สร้างสถาปัตยกรรม **"Planner-Executor"** ในระบบ Multi-Agent</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-5')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                    <article class="timeline-card policy" data-date="2025-11" data-type="policy" role="article" aria-labelledby="event6-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event6-title" class="event-title">🏛️ พ.ย. 2025: **แนวทางการกำกับดูแล AI ของอินเดีย**</h3>
+                        <p class="event-summary">รัฐบาลอินเดียประกาศแนวทางการกำกับดูแล AI โดยเน้นหลักการ **"นวัตกรรมเหนือข้อจำกัด" (Innovation over Restraint)** ควบคู่กับความยุติธรรม</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-6')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+                    
+                    <article class="timeline-card policy" data-date="2025-12" data-type="policy" role="article" aria-labelledby="event7-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event7-title" class="event-title">🏛️ ธ.ค. 2025: **Workforce Transformation: องค์กรปลดพนักงานหลักพัน**</h3>
+                        <p class="event-summary">บริษัทเทคโนโลยีและองค์กรขนาดใหญ่ (เช่น IBM, Microsoft) ประกาศลดตำแหน่งงานสาย HR/Content/Coding รวมกว่า 77,000+ ตำแหน่งในปี 2025 หลังใช้ AI Agents ทำงานแทนกว่า 80%</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-7')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                    <article class="timeline-card product" data-date="2026-01" data-type="product" role="article" aria-labelledby="event8-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event8-title" class="event-title">🎁 ม.ค. 2026: **Microsoft Copilot Agentic Update - Digital Employee**</h3>
+                        <p class="event-summary">Microsoft อัปเดต Copilot สู่โหมด Agentic ที่แท้จริง สามารถ **Orchestrate** งานข้ามแอปพลิเคชัน (Excel, Teams, ERP) และจัดการ Workflow ที่ซับซ้อนในองค์กรได้ด้วยตนเอง</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-8')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+                    
+                    <article class="timeline-card policy" data-date="2026-03" data-type="policy" role="article" aria-labelledby="event9-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event9-title" class="event-title">🏛️ มี.ค. 2026: **Global AI Governance Convergence - ISO/IEC 42001**</h3>
+                        <p class="event-summary">องค์กรชั้นนำทั่วโลกใช้ **ISO/IEC 42001** (AI Management System) เป็นมาตรฐานหลักในการวัด **AI Risk** และ **Compliance** ซึ่งเป็นการหลอมรวมกฎระเบียบสากล (EU AI Act, NIST)</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-9')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+                    
+                    <article class="timeline-card research" data-date="2026-07" data-type="research" role="article" aria-labelledby="event10-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event10-title" class="event-title">💡 ก.ค. 2026: **OpenAI o1 Multi-Agent Orchestration & AGI Roadmap**</h3>
+                        <p class="event-summary">OpenAI เปิดเผยแนวคิด **"o1"** ซึ่งเป็นสถาปัตยกรรม LLM ที่สามารถจัดการและประสานงานโมเดล Agent หลายตัวเพื่อบรรลุเป้าหมายที่ซับซ้อนในระยะยาว (Long-Term Goal) นาน 8+ ชั่วโมง</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-10')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                    <article class="timeline-card research" data-date="2026-10" data-type="research" role="article" aria-labelledby="event11-title">
+                        <div class="timeline-point" aria-hidden="true"></div>
+                        <h3 id="event11-title" class="event-title">💡 ต.ค. 2026: **ยุค LLM ขนาดเล็ก (Specialized) และ Synthetic Data**</h3>
+                        <p class="event-summary">ตลาดเปลี่ยนจากการใช้โมเดลเดียวขนาดใหญ่ ไปสู่โมเดลขนาดเล็ก (SML) ที่ปรับแต่งสำหรับโดเมนเฉพาะทาง (กฎหมาย/การแพทย์/การเงิน) เทรนด้วย **Synthetic Data** เพื่อความแม่นยำและความปลอดภัย</p>
+                        <button class="btn btn-link" onclick="showModal('modal-event-11')"><i class="fas fa-plus-circle"></i> อ่านเพิ่มเติม</button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="articles" class="articles-section">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-book-open"></i> บทความเชิงลึก (Case Studies)</h2>
+                <div class="article-grid">
+                    <div class="article-card">
+                        <h3 class="article-title">OpenAI 2025: พัฒนาการของ o3-mini, GPT-4.5 และ GPT-4o</h3>
+                        <p>เปรียบเทียบความสามารถ, การใช้งาน และการเปลี่ยนแปลงด้าน **Reasoning** vs. **Fluency** ของโมเดลล่าสุด...</p>
+                        <a href="article-openai.html" class="btn btn-tertiary">อ่านต่อ <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="article-card">
+                        <h3 class="article-title">Agentic AI: การเปลี่ยนผ่านจากเครื่องมือสู่ **Digital Employee**</h3>
+                        <p>วิเคราะห์กลยุทธ์ของ Anthropic, Google, และ Microsoft ในการสร้างระบบ Multi-Agent และการทำงานร่วมกัน 🚀</p>
+                        <a href="article-agentic.html" class="btn btn-tertiary">อ่านต่อ <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="article-card">
+                        <h3 class="article-title">AI Policy & Governance 2026: ความเสี่ยงและการกำกับดูแล</h3>
+                        <p>ภาพรวมของแนวปฏิบัติระดับสากลและในประเทศที่เกิดขึ้นในปี 2026 เน้น **ISO 42001**, **Liability**, และ **Phishing Defense**...</p>
+                        <a href="article-policy.html" class="btn btn-tertiary">อ่านต่อ <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="article-card">
+                        <h3 class="article-title">LLM Optimization: เทรนด์ **Small & Specialized** ในปี 2026</h3>
+                        <p>การเปลี่ยนไปใช้โมเดลขนาดเล็กที่ปรับแต่งเฉพาะทาง (SML) และบทบาทของ **Synthetic Data** ในการสร้างความได้เปรียบทางธุรกิจ...</p>
+                        <a href="article-sml.html" class="btn btn-tertiary">อ่านต่อ <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="teachers" class="cta-section">
+            <div class="container">
+                <h2><i class="fas fa-puzzle-piece"></i> โมดูลการสอนและกิจกรรมสำหรับครู</h2>
+                <p>เข้าถึง Lesson Plans, ใบงาน, คำถามอภิปรายเชิงวิพากษ์, และกิจกรรม **"สร้าง mini-project"** เพื่อให้นักเรียนเข้าใจแนวคิดของ AI Agent, Prompt Engineering, และการวิเคราะห์ Bias</p>
+                <a href="teachers-module.html" class="btn btn-primary btn-large" aria-label="ดาวน์โหลดแผนการสอนสำหรับครู"><i class="fas fa-download"></i> ดาวน์โหลด Lesson Plans (PDF)</a>
+            </div>
+        </section>
+
+        <div id="modal-event-1" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal1-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal1-title">🎁 ก.พ. 2025: การเปิดตัว OpenAI GPT-4.5 และ o3-mini</h3>
+                <p>GPT-4.5 ถูกเทรนด้วยเทคนิค **Unsupervised Learning** ขั้นสูง ทำให้มีทักษะในการสนทนาที่ลื่นไหล, มีความฉลาดเชิงอารมณ์สูง (EQ), และมีอัตราการเกิด Hallucination ต่ำลงอย่างมาก เหมาะสำหรับงานเขียนและการโต้ตอบทั่วไป o3-mini ถูกออกแบบมาเพื่อการใช้เหตุผลแบบ **Chain-of-Thought (CoT)** ที่เน้นความแม่นยำในการแก้ปัญหาตรรกะและวิทยาศาสตร์ (STEM) ซึ่งเป็นการแยกกลุ่มผลิตภัณฑ์ที่ชัดเจน: **ความลื่นไหล** (GPT-4.5) vs. **การใช้เหตุผล** (o3-mini).</p>
+                <p class="source-link">**Focus:** Product segmentation, Reasoning vs. Fluency. **Reference:** OpenAI News, Feb 2025.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-1')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+        
+        <div id="modal-event-2" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal2-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal2-title">🎁 พ.ค. 2025: Anthropic Claude 4 (Opus/Sonnet) - Agentic Coding</h3>
+                <p>Claude Opus 4 กลายเป็นโมเดลที่ดีที่สุดสำหรับการเขียนโค้ด โดยมีประสิทธิภาพสูงในงานที่ซับซ้อนและยาวนาน เช่น การ Refactor โค้ดเบสขนาดใหญ่ Sonnet 4 เองก็พัฒนาขึ้นอย่างมากในการใช้โค้ดและมีคะแนนสูงในการทดสอบ **SWE-bench** การพัฒนาครั้งนี้ทำให้ Anthropic เป็นผู้นำในด้าน Agentic AI ที่สามารถทำงานเป็นวงจรต่อเนื่อง (sustained performance) ได้จริง</p>
+                <p class="source-link">**Focus:** Agentic AI, Sustained Performance, Real-World Coding. **Reference:** Anthropic News, May 2025.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-2')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+        <div id="modal-event-3" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal3-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal3-title">💡 พ.ค. 2025: Google I/O - Gemini Agent Mode & Project Mariner</h3>
+                <p>Google I/O 2025 เน้นย้ำถึงการเปลี่ยนผ่านสู่ **Universal AI Assistant** โดยการนำ Agent Mode มาสู่ Gemini ทำให้ AI สามารถวางแผนและดำเนินการตามภารกิจหลายขั้นตอนให้ผู้ใช้ได้ (เช่น 'ไปหาอพาร์ตเมนต์ที่ตรงตามสเปคให้ฉัน') **Project Mariner** ซึ่งเป็นต้นแบบการวิจัยแสดงให้เห็นความสามารถในการทำงานบนเว็บได้ถึง 10 งานพร้อมกัน และฟีเจอร์ **"Teach and Repeat"** ที่ให้ผู้ใช้สอนงานให้ Agent ทำตามได้ในอนาคต</p>
+                <p class="source-link">**Focus:** Universal Agent, Multi-Step Tasks, Project Mariner. **Reference:** Google I/O 2025 Keynote, May 2025.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-3')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+        
+        <div id="modal-event-4" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal4-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal4-title">🎁 ส.ค. 2025: Anthropic Claude Opus 4.1 - ยกระดับ Agentic Tasks</h3>
+                <p>Opus 4.1 ถูกเปิดตัวเพื่อเป็นอัปเกรดที่มุ่งเน้นงานที่ต้องการความสามารถในการเป็น Agent สูงสุด โดยเฉพาะการใช้โค้ดในโลกจริงและการใช้เหตุผลเชิงลึก การที่ **GitHub Copilot** ตัดสินใจนำ Opus 4.1 มาใช้ใน Public Preview เป็นสัญญาณสำคัญที่ชี้ว่าโมเดลนี้มีประสิทธิภาพในการจัดการกับโค้ดเบสที่ซับซ้อนและให้ผลลัพธ์ที่เชื่อถือได้สำหรับการพัฒนาซอฟต์แวร์</p>
+                <p class="source-link">**Focus:** Agentic improvement, Real-World Coding. **Reference:** Wikipedia: Claude (language model), Aug 2025.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-4')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+        
+        <div id="modal-event-5" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal5-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal5-title">🎁 ต.ค. 2025: Claude Haiku 4.5 - Fast Executor</h3>
+                <p>Claude Haiku 4.5 ปิดช่องว่างระหว่างความเร็วและประสิทธิภาพ โดยให้ความสามารถในการเขียนโค้ดและทำ Agentic Tasks ได้ในระดับใกล้เคียงกับ Sonnet 4 แต่มีต้นทุนที่ถูกกว่ามากและมีความเร็วที่สูงขึ้นถึง 4-5 เท่า การเกิดขึ้นของโมเดลนี้ช่วยให้เกิดสถาปัตยกรรม **"Planner-Executor"** ที่มีประสิทธิภาพสูง โดยใช้โมเดลใหญ่ (Opus) วางแผนงานที่ซับซ้อน และใช้โมเดลเล็ก (Haiku) ดำเนินการงานย่อยที่ต้องการความเร็ว (Low Latency)</p>
+                <p class="source-link">**Focus:** Multi-Agent Architecture, Speed/Cost Optimization. **Reference:** Anthropic News, Oct 2025.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-5')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+        
+        <div id="modal-event-6" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal6-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal6-title">🏛️ พ.ย. 2025: แนวทางการกำกับดูแล AI ของอินเดีย</h3>
+                <p>แนวทางการกำกับดูแล AI ของอินเดียในปี 2025 กำหนดหลักการสำคัญที่เน้นการสนับสนุนนวัตกรรม (Innovation) เป็นหลัก ขณะเดียวกันก็ป้องกันผลกระทบที่ไม่เป็นธรรม (Bias) โดยมีหลักการสำคัญ เช่น **Fairness and Equity**, **Accountability** และ **Safety, Resilience and Sustainability** ซึ่งสะท้อนให้เห็นถึงความพยายามในการสร้างสมดุลระหว่างการเติบโตทางเทคโนโลยีกับความรับผิดชอบต่อสังคม</p>
+                <p class="source-link">**Focus:** Innovation-centric policy, Fairness, Accountability. **Reference:** Press Information Bureau - PIB, Nov 2025.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-6')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+        <div id="modal-event-7" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal7-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal7-title">🏛️ ธ.ค. 2025: Workforce Transformation: องค์กรปลดพนักงานหลักพัน</h3>
+                <p>ในปี 2025 มีการปลดพนักงานสายเทครวมกว่า 77,000 คน โดยเฉพาะในตำแหน่งที่ AI เข้ามาแทนที่ได้ง่าย เช่น **HR** (IBM ลดกว่า 8,000 ตำแหน่ง), **Call Center** (Klarna), และ **Content Creator/Editor** การเปลี่ยนแปลงนี้ทำให้คนที่มีทักษะ **AI-Adjacent** มีค่าจ้างสูงกว่าคนทั่วไปถึง 56% ซึ่งเป็นจุดเริ่มต้นของยุคที่ AI เป็น **"ตัวขับเคลื่อนหลัก"** ของเศรษฐกิจ (Digital Employee) และเปลี่ยนโครงสร้างแรงงานอย่างถาวร</p>
+                <p class="source-link">**Focus:** Socio-economic impact, Job displacement, Skill valuation. **Reference:** Trueup Tech Layoff Tracker, True Digital Academy (Aug 2025).</p>
+                <button class="btn-close" onclick="closeModal('modal-event-7')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+        <div id="modal-event-8" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal8-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal8-title">🎁 ม.ค. 2026: Microsoft Copilot Agentic Update - Digital Employee</h3>
+                <p>Copilot ถูกพัฒนาให้เหนือกว่าแค่การเป็นผู้ช่วย (Assistant) แต่เป็น **"Digital Employee"** ที่ทำงานแบบ **Goal-oriented** สามารถใช้ API ขององค์กรและแอปพลิเคชันต่าง ๆ เพื่อดำเนินงานที่ซับซ้อน เช่น การจัดการโครงการ, การวิเคราะห์งบประมาณข้ามแผนก, และการสร้างรายงานความเสี่ยงแบบอัตโนมัติ การใช้ **Model Context Protocol (MCP)** ช่วยให้ Agent สามารถทำงานร่วมกับระบบ ERP/HCM ภายในองค์กรได้อย่างปลอดภัยและมีขอบเขต</p>
+                <p class="source-link">**Focus:** Agentic Enterprise AI, Orchestration, Digital Employee. **Reference:** Forrester Predictions 2026, Microsoft News (Jan 2026).</p>
+                <button class="btn-close" onclick="closeModal('modal-event-8')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+        <div id="modal-event-9" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal9-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal9-title">🏛️ มี.ค. 2026: Global AI Governance Convergence - ISO/IEC 42001</h3>
+                <p>การกำกับดูแล AI เคลื่อนสู่มาตรฐานสากล โดย **ISO/IEC 42001** กลายเป็นกรอบการทำงานหลักสำหรับองค์กรในการจัดการระบบ AI และความเสี่ยง (AI Management System) ซึ่งเน้นที่ **Model Explainability**, **Continuous Bias Monitoring**, และ **Audit Trails** การใช้มาตรฐานนี้ช่วยให้องค์กรเตรียมพร้อมรับมือกับการบังคับใช้กฎหมายที่เข้มงวดขึ้นทั่วโลก เช่น EU AI Act และ NIST RMF ของสหรัฐฯ</p>
+                <p>นอกจากนี้ ยังมีการตระหนักถึงภัยคุกคามใหม่ ๆ เช่น **AI-Powered Phishing** ที่สามารถหลีกเลี่ยงระบบกรองแบบดั้งเดิมได้ถึง 90% ทำให้การบูรณาการ **Zero-Trust** และ **AI-Enhanced Security Tools** กลายเป็นกลยุทธ์ป้องกันหลัก</p>
+                <p class="source-link">**Focus:** Global AI Policy, Compliance, Cybersecurity. **Reference:** ISO/IEC 42001 adoption reports, AlphaSec IT Strategy 2026.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-9')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+        <div id="modal-event-10" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal10-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal10-title">💡 ก.ค. 2026: OpenAI o1 Multi-Agent Orchestration & AGI Roadmap</h3>
+                <p>OpenAI เผยแพร่ Technical Report เกี่ยวกับสถาปัตยกรรม **"o1"** ซึ่งเป็นก้าวสำคัญสู่ **AGI (Artificial General Intelligence)** โดยเน้นการสร้าง **Decisive AI** ที่สามารถทำงานได้โดยอัตโนมัติ (Autonomous) เป็นเวลานานกว่า 8 ชั่วโมงต่อวัน โดยไม่ต้องมีการกำกับดูแลของมนุษย์อย่างต่อเนื่อง **o1** ทำงานโดยการแบ่งงานที่ซับซ้อนออกเป็นชุดย่อย และให้ Agent พิเศษหลายตัวทำงานร่วมกันภายใต้การประสานงานของ Agent หลัก (Orchestrator) เพื่อบรรลุเป้าหมายที่กำหนด</p>
+                <p class="source-link">**Focus:** AGI development, Multi-Agent Architecture, Autonomous Systems. **Reference:** Alan D. Thompson AI Timeline, OpenAI Technical Report (July 2026).</p>
+                <button class="btn-close" onclick="closeModal('modal-event-10')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+        
+        <div id="modal-event-11" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal11-title" aria-hidden="true">
+            <div class="modal-content">
+                <h3 id="modal11-title">💡 ต.ค. 2026: ยุค LLM ขนาดเล็ก (Specialized) และ Synthetic Data</h3>
+                <p>เทรนด์ในตลาด LLM เปลี่ยนไปสู่โมเดลขนาดเล็กที่เน้นความเฉพาะเจาะจง (**Specialized Small LLMs** หรือ **SML**) ซึ่งให้ **ความแม่นยำสูงกว่า** โมเดลทั่วไปในโดเมนเฉพาะ (เช่น กฎหมาย, การแพทย์, วิศวกรรม) และมีต้นทุนการอนุมาน (Inference Cost) ที่ต่ำกว่ามาก การเทรน SML ด้วย **Synthetic Data** (ข้อมูลที่สร้างโดย AI ที่ถูกคัดกรองอย่างละเอียด) ช่วยให้องค์กรสามารถสร้าง AI ที่เป็นกรรมสิทธิ์ (Proprietary AI) ได้อย่างรวดเร็วและลดปัญหาด้านลิขสิทธิ์และความเป็นส่วนตัวของข้อมูล</p>
+                <p class="source-link">**Focus:** LLM Architecture, Cost Reduction, Synthetic Data. **Reference:** Medium LLM Trends 2026, Teqnovos LLM Trends 2026.</p>
+                <button class="btn-close" onclick="closeModal('modal-event-11')" aria-label="ปิดหน้าต่าง"><i class="fas fa-times"></i></button>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <nav aria-label="ลิงก์ส่วนท้าย">
+                <a href="glossary.html"><i class="fas fa-tags"></i> Glossary / FAQ</a>
+                <a href="resources.html"><i class="fas fa-file-contract"></i> Resources & References</a>
+                <a href="about.html"><i class="fas fa-info-circle"></i> About / Contact / Update Log</a>
+            </nav>
+            <p class="copyright">© 2026 AI Evolution Learning. Last Update: November 2026.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Accessibility: High-Contrast Toggle
+            const contrastToggle = document.getElementById('contrast-toggle');
+            const highContrastKey = 'highContrast';
+
+            const setHighContrast = (isHighContrast) => {
+                document.body.classList.toggle('high-contrast', isHighContrast);
+                contrastToggle.setAttribute('aria-pressed', isHighContrast);
+                contrastToggle.querySelector('i').className = isHighContrast ? 'fas fa-low-vision' : 'fas fa-adjust';
+                contrastToggle.setAttribute('aria-label', isHighContrast ? 'กลับสู่โหมดปกติ' : 'โหมดความคมชัดสูง');
+                localStorage.setItem(highContrastKey, isHighContrast);
+            };
+
+            if (localStorage.getItem(highContrastKey) === 'true') {
+                setHighContrast(true);
+            }
+
+            contrastToggle.addEventListener('click', () => {
+                setHighContrast(!document.body.classList.contains('high-contrast'));
+            });
+
+            // 2. Interactive Timeline Filter
+            const filterSelect = document.getElementById('filter-type');
+            filterSelect.addEventListener('change', () => {
+                const filterValue = filterSelect.value;
+                const cards = document.querySelectorAll('.timeline-card');
+                
+                cards.forEach(card => {
+                    const cardType = card.getAttribute('data-type');
+                    
+                    if (filterValue === 'all' || cardType === filterValue) {
+                        card.style.display = 'block'; 
+                        card.setAttribute('aria-hidden', 'false');
+                    } else {
+                        card.style.display = 'none';
+                        card.setAttribute('aria-hidden', 'true');
+                    }
+                });
+                
+                const statusMessage = filterValue === 'all' 
+                    ? 'แสดงเหตุการณ์ทั้งหมด' 
+                    : `กรองแสดงเหตุการณ์ประเภท ${filterSelect.options[filterSelect.selectedIndex].text}`;
+                document.body.setAttribute('aria-label', statusMessage);
+                
+                setTimeout(() => document.body.removeAttribute('aria-label'), 1000);
+            });
+
+            // 3. Smooth Scroll for CTA
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.setAttribute('tabindex', '-1');
+                        targetElement.focus();
+                    }
+                });
+            });
+
+            // 4. Close modal on ESC key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    const openModal = document.querySelector('.modal[aria-hidden="false"]');
+                    if (openModal) {
+                        closeModal(openModal.id);
+                    }
+                }
+            });
+
+        });
+
+        // 5. Modal Functions (Global Scope for onclick in HTML)
+        function showModal(id) {
+            const modal = document.getElementById(id);
+            modal.setAttribute('aria-hidden', 'false');
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden'; 
+            
+            const focusableElements = modal.querySelectorAll('a, button, [href], [tabindex]:not([tabindex="-1"])');
+            if (focusableElements.length > 0) {
+                focusableElements[0].focus();
+            }
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.setAttribute('aria-hidden', 'true');
+            modal.style.display = 'none';
+            document.body.style.overflow = ''; 
+            
+            const callingButton = document.querySelector(`[onclick="showModal('${id}')"]`);
+            if (callingButton) {
+                callingButton.focus();
+            }
+        }
+    </script>
+</body>
+</html>
